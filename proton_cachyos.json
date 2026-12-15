@@ -4,6 +4,17 @@
   "aarch64_supported": true,
   "versions": [
     {
+      "version": "11.0-20261203-proton-cachyos",
+      "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64.tar.xz",
+      "urls": {
+        "x86_64": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64.tar.xz",
+        "aarch64": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-arm64.tar.xz",
+        "x86_64_hash": "d43555b50bf333244bd3c637287301a86703f8f8591d6e9dc37323be9bb1e34b",
+        "aarch64_hash": "91e65e1d1f467b689cf23bb3167628a136eabdc7c785080f003f64a8f03b2819"
+      },
+      "hash": "d43555b50bf333244bd3c637287301a86703f8f8591d6e9dc37323be9bb1e34b"
+    },
+    {
       "version": "11.0-20261015-proton-cachyos",
       "url": "https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64.tar.xz",
       "urls": {
