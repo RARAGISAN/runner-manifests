@@ -4,6 +4,17 @@
   "aarch64_supported": true,
   "versions": [
     {
+      "version": "11.0-20261218-proton-twintail",
+      "url": "https://github.com/TwintailTeam/proton-twintail/releases/download/twintail-11.0-20261218-slr/proton-twintail-11.0-20261218-slr-x86_64.tar.xz",
+      "urls": {
+        "x86_64": "https://github.com/TwintailTeam/proton-twintail/releases/download/twintail-11.0-20261218-slr/proton-twintail-11.0-20261218-slr-x86_64.tar.xz",
+        "aarch64": "https://github.com/TwintailTeam/proton-twintail/releases/download/twintail-11.0-20261218-slr/proton-twintail-11.0-20261218-slr-arm64.tar.xz",
+        "x86_64_hash": "b1ff07b91ead39714c934faa2c2701943c04a0d4683692ab1568f89c615fe335",
+        "aarch64_hash": "58644d81c65640cf4c2c99ef1b354ac34514f0d3291ae531aaef9577747cf85d"
+      },
+      "hash": "b1ff07b91ead39714c934faa2c2701943c04a0d4683692ab1568f89c615fe335"
+    },
+    {
       "version": "11.0-20261016-proton-twintail",
       "url": "https://github.com/TwintailTeam/proton-twintail/releases/download/twintail-11.0-20261016-slr/proton-twintail-11.0-20261016-slr-x86_64.tar.xz",
       "urls": {
