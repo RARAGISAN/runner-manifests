@@ -9,6 +9,9 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true  
 
+permissions:
+  contents: write
+
 jobs:
   run-scripts-and-pr:
     runs-on: ubuntu-latest
@@ -31,6 +34,7 @@ jobs:
           mv proton_vanilla.json scripts/generated/
           mv proton_twintail.json scripts/generated/
           mv proton_wineland.json scripts/generated/
+          mv proton_dw.json scripts/generated/
       - name: Run all scripts
         run: |
           echo "Current working directory: $(pwd)"

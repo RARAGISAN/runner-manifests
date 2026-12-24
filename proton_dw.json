@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "display_name": "Proton (DW)",
+  "aarch64_supported": false,
+  "versions": [
+    {
+      "version": "11.0-20-proton-dw",
+      "url": "https://github.com/dawn-winery/dwproton-mirror/releases/download/dwproton-11.0-20/dwproton-11.0-20-x86_64.tar.xz",
+      "urls": {
+        "x86_64": "https://github.com/dawn-winery/dwproton-mirror/releases/download/dwproton-11.0-20/dwproton-11.0-20-x86_64.tar.xz",
+        "aarch64": "",
+        "x86_64_hash": "166747a792e18030c7629d95f0637ee0f07e467e52290cafc858d713d6e5d934",
+        "aarch64_hash": ""
+      },
+      "hash": "166747a792e18030c7629d95f0637ee0f07e467e52290cafc858d713d6e5d934"
+    }
+  ],
+  "paths": {
+    "wine32": "proton",
+    "wine64": "proton",
+    "wine_server": "files/bin/wineserver",
+    "wine_boot": ""
+  }
+}
